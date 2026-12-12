@@ -2,6 +2,11 @@
 
 確認日：2026-11-10。対象：ZED-F9P HPG 1.32、Harxon HX-CSX601A。
 
+2026-12-01〜02の実機受信・屋外bag・再生表示は
+[追加の確認記録](validation/gnss_walk_lichtblick_20261202.md) を参照。
+記録とLichtblickの操作手順は [記録・再生手順](gnss_recording_lichtblick.md)。
+以下の2026-11-10の受信確認・未実施事項は当時の条件として保持する。
+
 ## 大学CIT局（RTKの既定接続先）
 
 当初の公開HP・GitHub調査では接続先を確認できなかったが、その後ユーザー提供資料で

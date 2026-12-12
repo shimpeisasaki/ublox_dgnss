@@ -1,0 +1,126 @@
+{
+  "configById": {
+    "map!gnss": {
+      "title": "GNSS position / covariance",
+      "layer": "map",
+      "customTileUrl": "",
+      "disabledTopics": [],
+      "followTopic": "/gnss/fix",
+      "topicColors": {
+        "/gnss/fix": "#009cff"
+      },
+      "center": {
+        "lat": 35.68844588,
+        "lon": 140.02018985
+      },
+      "zoomLevel": 17
+    },
+    "Indicator!receiving": {
+      "title": "Receiver input",
+      "path": "/gnss/status.receiving",
+      "style": "background",
+      "fallbackColor": "#546e7a",
+      "fallbackLabel": "WAITING",
+      "rules": [
+        {
+          "operator": "=",
+          "rawValue": "true",
+          "label": "RECEIVING",
+          "color": "#267d38"
+        },
+        {
+          "operator": "=",
+          "rawValue": "false",
+          "label": "NO INPUT",
+          "color": "#b3261e"
+        }
+      ]
+    },
+    "Indicator!solution": {
+      "title": "GNSS solution",
+      "path": "/gnss/status.solution",
+      "style": "background",
+      "fallbackColor": "#546e7a",
+      "fallbackLabel": "WAITING",
+      "rules": [
+        {
+          "operator": "=",
+          "rawValue": "0",
+          "label": "UNKNOWN",
+          "color": "#546e7a"
+        },
+        {
+          "operator": "=",
+          "rawValue": "1",
+          "label": "NO FIX",
+          "color": "#b3261e"
+        },
+        {
+          "operator": "=",
+          "rawValue": "2",
+          "label": "STANDALONE",
+          "color": "#546e7a"
+        },
+        {
+          "operator": "=",
+          "rawValue": "3",
+          "label": "DIFFERENTIAL",
+          "color": "#546e7a"
+        },
+        {
+          "operator": "=",
+          "rawValue": "4",
+          "label": "RTK FLOAT",
+          "color": "#ab6500"
+        },
+        {
+          "operator": "=",
+          "rawValue": "5",
+          "label": "RTK FIXED",
+          "color": "#267d38"
+        }
+      ]
+    },
+    "RawMessages!status": {
+      "title": "GNSS validity / timestamps",
+      "topicPath": "/gnss/status",
+      "diffEnabled": false,
+      "diffMethod": "custom",
+      "diffTopicPath": "",
+      "showFullMessageForDiff": false
+    },
+    "RawMessages!rtcm": {
+      "title": "RTCM received by receiver",
+      "topicPath": "/ubx_rxm_rtcm",
+      "diffEnabled": false,
+      "diffMethod": "custom",
+      "diffTopicPath": "",
+      "showFullMessageForDiff": false
+    }
+  },
+  "globalVariables": {},
+  "userNodes": {},
+  "linkedGlobalVariables": [],
+  "playbackConfig": {
+    "speed": 1
+  },
+  "layout": {
+    "direction": "row",
+    "first": "map!gnss",
+    "second": {
+      "direction": "column",
+      "first": {
+        "direction": "row",
+        "first": "Indicator!receiving",
+        "second": "Indicator!solution"
+      },
+      "second": {
+        "direction": "column",
+        "first": "RawMessages!status",
+        "second": "RawMessages!rtcm"
+      },
+      "splitPercentage": 20
+    },
+    "splitPercentage": 62
+  }
+}

@@ -6,6 +6,7 @@
 | 資料 | 役割 |
 | --- | --- |
 | [受信機設定・確認状況・残課題](receiver_configuration.md) | 採用した5 Hz・衛星選別設定、保存の証拠、PyGPSClientの注意、今後の検証 |
+| [GNSS記録・再生とLichtblick](gnss_recording_lichtblick.md) | このPCでのrosbag記録・再生・地図表示・停止、レイアウトJSON |
 | [GNSS出力契約](gnss_output_contract.md) | 測位時刻・有効性・共分散・鮮度、受信状況・RTK品質、位置の無効時非配信、疑似入力試験 |
 | [RTK準備と確認記録](rtk_tsudanuma.md) | CIT/松戸の選択、補正経路、認証情報の扱い、再接続、受信とFixの区別 |
 | [READMEの互換出力・起動設定](../README.md#gnss_launch-compatible-topics) | 導入・起動・出力トピックの入口 |
@@ -15,6 +16,7 @@
 
 | 記録 | 読む目的 |
 | --- | --- |
+| [2026-12-01〜02 屋外記録・Lichtblick再生確認](validation/gnss_walk_lichtblick_20261202.md) | bagの同定・件数、実機受信と再生表示、既存バイナリ・未解決事象・未評価条件 |
 | [2026-11-09 ドライバー比較](history/2026-11-09_gnss-driver-comparison.md) | ublox_dgnss継続の理由、比較対象と当時の制約 |
 | [2026-11-09 PyGPSClientレビュー](history/2026-11-09_pygpsclient-config-review.md) | 特定バージョンの疑似応答で確認した4指摘と再現方法 |
 | [2026-11-10までの引継ぎ記録](history/2026-11-10_gnss-handoff.md) | 1 Hz案から5 Hz採用、実機設定保存、RTK既定変更、出力修正までの経緯 |
